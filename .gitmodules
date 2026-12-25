@@ -1,0 +1,6 @@
+[submodule "mist-modules"]
+	path = mist-modules
+	url = https://github.com/teiram/mist-modules.git
+[submodule "Pasopia7_MiSTer"]
+	path = Pasopia7_MiSTer
+	url = https://github.com/MiSTer-devel/Pasopia7_MiSTer.git

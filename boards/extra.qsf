@@ -1,0 +1,3 @@
+# clock for the monitor: a second PLL
+set_global_assignment -name VERILOG_FILE pll_video.v
+set_global_assignment -name AUTO_MERGE_PLLS OFF
