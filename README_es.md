@@ -38,9 +38,9 @@ Compila y cumple tiempos en las cuatro placas (MiST con Quartus 13.1, las demás
 
 | | MiST | SiDi | SiDi128 | Poseidon |
 |---|---|---|---|---|
-| Elementos lógicos | 13.752 (56 %) | 13.584 (61 %) | 14.641 (12 %) | 13.624 (9 %) |
+| Elementos lógicos | 13.799 (56 %) | 13.627 (61 %) | 14.638 (12 %) | 13.638 (9 %) |
 | Bloques de memoria M9K | 49 de 66 | 49 de 66 | 54 de 432 | 49 de 720 |
-| Peor setup / hold | 0,64 / 0,15 ns | 0,97 / 0,15 ns | 0,80 / 0,14 ns | 2,02 / 0,13 ns |
+| Peor setup / hold | 1,43 / 0,15 ns | 0,93 / 0,15 ns | 0,39 / 0,14 ns | 2,35 / 0,10 ns |
 
 En simulación el Pasopia 7 arranca su BASIC y ejecuta órdenes, y la imagen para el monitor tiene la temporización
 correcta. Falta probarlo en las placas: se agradecen los informes.

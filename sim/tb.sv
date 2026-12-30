@@ -270,6 +270,19 @@ module tb #(
         endcase
     end
 
+    // the chips of the boards have 8192 rows: a refresh each 7.8 us
+    integer refs = 0, gap = 0, max_gap = 0, long_total = 0;
+    always @(negedge clk) begin
+        gap <= gap + 1;
+        if (refs > 20) long_total <= long_total + 1;
+        if ({nCS, nRAS, nCAS, nWE} == 4'b0001) begin
+            refs <= refs + 1;
+            gap <= 0;
+            if (refs > 20 && gap > max_gap) max_gap <= gap;
+        end
+    end
+    final $display("SDRAM: a refresh each %0.2f us, at most %0.2f (limit 7.81)", long_total / 57.0 / (refs - 20.0), max_gap / 57.0);
+
     wire ce_pix, HBlank, VBlank;
     wire [2:0] color;
 

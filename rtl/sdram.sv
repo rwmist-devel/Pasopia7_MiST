@@ -59,9 +59,9 @@ module sdram #(
     // one word, CAS latency 2
     localparam MODE = 13'h220;
 
-    // 4096 rows in 64 ms are 890 clocks for each one
-    localparam REFRESH = 10'd400;
-    localparam REFRESH_LATE = 10'd800;
+    // 8192 rows in 64 ms are 445 clocks for each one
+    localparam REFRESH = 10'd200;
+    localparam REFRESH_LATE = 10'd420;
 
     reg [3:0] cmd = CMD_NOP;
     reg [15:0] dq_out;

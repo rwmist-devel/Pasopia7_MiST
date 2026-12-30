@@ -116,4 +116,5 @@ int main(int argc, char **argv) {
     for (int i = 0; i < 4; i++) if (const char *o = getenv((std::string(slot[i]) + "OUT").c_str())) { FILE *f = fopen(o, "wb"); fwrite(img[i].data(), 1, img[i].size(), f); fclose(f); }
     fclose(snd);
     if (io) fclose(io);
+    t->final();
 }

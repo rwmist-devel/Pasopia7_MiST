@@ -38,9 +38,9 @@ Compiles and meets timing on the four boards (MiST with Quartus 13.1, the others
 
 | | MiST | SiDi | SiDi128 | Poseidon |
 |---|---|---|---|---|
-| Logic elements | 13,752 (56 %) | 13,584 (61 %) | 14,641 (12 %) | 13,624 (9 %) |
+| Logic elements | 13,799 (56 %) | 13,627 (61 %) | 14,638 (12 %) | 13,638 (9 %) |
 | M9K memory blocks | 49 of 66 | 49 of 66 | 54 of 432 | 49 of 720 |
-| Worst setup / hold | 0.64 / 0.15 ns | 0.97 / 0.15 ns | 0.80 / 0.14 ns | 2.02 / 0.13 ns |
+| Worst setup / hold | 1.43 / 0.15 ns | 0.93 / 0.15 ns | 0.39 / 0.14 ns | 2.35 / 0.10 ns |
 
 In simulation the Pasopia 7 starts its BASIC and runs commands, and the picture for the monitor has the right timing. Not
 tested on the boards yet: reports are welcome.
